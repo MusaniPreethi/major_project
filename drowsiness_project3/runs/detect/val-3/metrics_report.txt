@@ -1,0 +1,20 @@
+
+------------------------------------------------------------------------------
+CONFUSION MATRIX computed at confidence threshold 0.25
+------------------------------------------------------------------------------
+
+CONFUSION MATRIX (rows = predicted, columns = true)
+  last column 'background' = detections where there was no real object (false alarms)
+  last row    'background' = real objects the model missed
+              closed_eye    open_eye     yawning  background
+closed_eye          3339          31           2         792
+open_eye              43        1775           2         925
+yawning                0          83        1655        1130
+background           509         521          17           0
+
+PER-CLASS TP / FP / FN (calculated from the confusion matrix)
+Class             TP      FP      FN   Precision    Recall      F1
+closed_eye      3339     825     552       0.802     0.858   0.829
+open_eye        1775     970     635       0.647     0.737   0.689
+yawning         1655    1213      21       0.577     0.987   0.728
+ALL             6769    3008    1208       0.692     0.849   0.763

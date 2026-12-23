@@ -1,0 +1,30 @@
+
+==============================================================================
+EVALUATION RESULTS  (test split, weights: ..\eyesyawn.pt)
+==============================================================================
+Class            Instances  Precision   Recall      F1   mAP@50  mAP@50-95
+closed_eye            3891      0.861    0.812   0.836    0.902      0.522
+open_eye              2410      0.687    0.644   0.664    0.738      0.438
+yawning               1676      0.681    0.880   0.768    0.859      0.608
+ALL                             0.743    0.779   0.760    0.833      0.523
+
+SUMMARY (same metrics as Table 4 of the base paper)
+  Precision : 0.743
+  Recall    : 0.779
+  F1-score  : 0.760
+  mAP@50    : 0.833
+  mAP@50-95 : 0.523
+
+CONFUSION MATRIX (rows = predicted, columns = true)
+              closed_eye    open_eye     yawning  background
+closed_eye          3768          85           2       25632
+open_eye              81        2137           2       16335
+yawning                0         156        1669        5577
+background            42          32           3           0
+
+PER-CLASS TP / FP / FN (calculated from the confusion matrix)
+Class             TP      FP      FN   Precision    Recall      F1
+closed_eye      3768   25719     123       0.128     0.968   0.226
+open_eye        2137   16418     273       0.115     0.887   0.204
+yawning         1669    5733       7       0.225     0.996   0.368
+ALL             7574   47870     403       0.137     0.949   0.239
